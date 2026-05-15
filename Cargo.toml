@@ -1,0 +1,22 @@
+[package]
+name = "mac-agent"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# The 'engine' - Extremely fast, native Rust ML
+candle-core = "0.8.2"
+candle-transformers = "0.8.2"
+candle-nn = "0.8.2"
+
+# For processing text into numbers the AI understands
+tokenizers = "0.21.0"
+
+# For downloading the tiny model files directly
+hf-hub = "0.4.0"
+
+# High-performance async runtime
+tokio = { version = "1", features = ["full"] }
+
+# For executing Mac system commands
+tokio-process = "0.2"
